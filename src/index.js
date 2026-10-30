@@ -589,7 +589,7 @@ async function handleRedirect(request, reqUrl, env) {
     cleanHost = new URL(cleanDestination).hostname;
   } catch {}
 
-  const bgImageUrl = "https://sun9-74.vkuserphoto.ru/s/v1/ig2/npu_pP_hhE9Z9msyt8O0ZqkNSu0jeY1pI6bozg9pXYKRoW5M93GbxLLq87viFCSQ7NBrRE7cgmjZsBWnO6sAHzmz.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1672x941&from=bu&u=0rcrS36OUVo-vJGCHcjMyHXPDxAiMcc3qoRaevN8YYY&cs=1672x0";
+  const bgImageUrl = "https://raw.githubusercontent.com/meetupmozyr-svg/counter/28ef8732efbbc5572216bc11cf58820d79361af3/doorman.png";
 
   const consentHtml = `
     <!DOCTYPE html>
